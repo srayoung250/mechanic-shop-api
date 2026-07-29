@@ -2,3 +2,9 @@ Flask
 Flask-SQLAlchemy
 flask-marshmallow
 marshmallow-sqlalchemy
+flask-swagger
+flask-swagger-ui
+PyYAML
+Flask-Limiter
+Flask-Caching
+python-jose

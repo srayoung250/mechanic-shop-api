@@ -4,6 +4,7 @@ from app.models import ServiceTicket
 
 class ServiceTicketSchema(ma.SQLAlchemyAutoSchema):
     mechanics = ma.Nested("MechanicSchema", many=True, only=("id", "name", "email"), dump_only=True)
+    parts = ma.Nested("InventorySchema", many=True, only=("id", "name", "price"), dump_only=True)
 
     class Meta:
         model = ServiceTicket
